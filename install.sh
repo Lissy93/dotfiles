@@ -79,7 +79,7 @@ make_intro () {
   C2="\033[0;35m"
   C3="\x1b[2m"
   echo -e "${CYAN_B}The seup script will do the following:${RESET}\n"\
-  "${C2}(1) Pre-Setup Tasls\n"\
+  "${C2}(1) Pre-Setup Tasks\n"\
   "  ${C3}- Check that all requirements are met, and system is compatible\n"\
   "  ${C3}- Sets environmental variables from params, or uses sensible defaults\n"\
   "  ${C3}- Output welcome message and summary of changes\n"\
